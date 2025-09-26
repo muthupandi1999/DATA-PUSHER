@@ -8,7 +8,7 @@ const MONGO_URI = process.env.MONGO_URI || "mongodb://localhost:27017/Data-pushe
 const startServer = async () => {
   try {
     await connectDB(MONGO_URI);
-    // await createRedisClient()
+    await createRedisClient()
     app.listen(PORT, () => {
       console.log(`Server running on port ${PORT}`);
     });
